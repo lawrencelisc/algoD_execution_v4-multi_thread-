@@ -1,0 +1,10 @@
+algo_hr_btc:
+  BTC_HR_API_KEY: 8dX9UBCPdQLH6AFQww
+  BTC_HR_SECRET_KEY: 9tcWZVbM04h6rJMnRWRGiUhVdXqmbK65s4j8
+
+algo_hr_eth:
+  ETH_HR_API_KEY: 5nkO18zDpIrRYs2XZE
+  ETH_HR_SECRET_KEY: 2GwOnHXGDRMvLBrBdpRB63luxg9X5NOMB4ct
+
+grassnode:
+  GN_API: 2wlOd0ApVQgg4SDPqFk2Lq2Btku

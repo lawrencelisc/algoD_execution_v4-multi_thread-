@@ -1,0 +1,15 @@
+name,symbol,endpt_col,strat,mode,short_rol,long_rol,rol,thres,num_std,url
+101_breakdowns_price_realized_usd_by_age,BTC,more_10y,zscore,long_short,,,501,2,,https://api.glassnode.com/v1/metrics/breakdowns/price_realized_usd_by_age
+102_breakdowns_marketcap_realized_usd_by_age,BTC,more_10y,zscore,long_short,,,291,1.8,,https://api.glassnode.com/v1/metrics/breakdowns/marketcap_realized_usd_by_age
+103_entities_supply_balance_1k_10k,BTC,v,ma_cross,long,28,200,,,,https://api.glassnode.com/v1/metrics/entities/supply_balance_1k_10k
+104_entities_supply_balance_10k_100k_pit,BTC,v,zscore,long_short,,,231,-2.2,,https://api.glassnode.com/v1/metrics/entities/supply_balance_10k_100k_pit
+105_derivatives_futures_volume_daily_sum,BTC,v,momentum,short,,,52,25,,https://api.glassnode.com/v1/metrics/derivatives/futures_volume_daily_sum
+106_breakdowns_mvrv_by_age,BTC,aggregated,zscore,long,,,481,0.8,,https://api.glassnode.com/v1/metrics/breakdowns/mvrv_by_age
+107_protocols_aave_v2_borrows_sum_by_token,ETH,CVX,zscore,long,,,491,0.2,,https://api.glassnode.com/v1/metrics/protocols/aave_v2_borrows_sum_by_token
+108_protocols_aave_v2_borrows_sum_by_token,ETH,CVX,zscore,short,,,81,2.2,,https://api.glassnode.com/v1/metrics/protocols/aave_v2_borrows_sum_by_token
+109_breakdowns_mvrv_by_age,ETH,1d_1w,zscore,long_short,,,161,-1.8,,https://api.glassnode.com/v1/metrics/breakdowns/mvrv_by_age
+110_market_spot_volume_daily_sum_all,ETH,crypto.com,zscore,long_short,,,121,-0.4,,https://api.glassnode.com/v1/metrics/market/spot_volume_daily_sum_all
+111_market_price_usd_ohlc,ETH,c,ma_cross,long,2,80,,,,https://api.glassnode.com/v1/metrics/market/price_usd_ohlc
+112_protocols_aave_v2_borrows_sum_by_token,ETH,REN,zscore,long_short,,,461,-2,,https://api.glassnode.com/v1/metrics/protocols/aave_v2_borrows_sum_by_token
+113_derivatives_futures_volume_daily_sum_all,ETH,crypto.com,ma_cross,long_short,26,70,,,,https://api.glassnode.com/v1/metrics/derivatives/futures_volume_daily_sum_all
+114_protocols_aave_v2_available_liquidity_perc_by_token,ETH,DPI,zscore,short,,,371,1.2,,https://api.glassnode.com/v1/metrics/protocols/aave_v2_available_liquidity_perc_by_token

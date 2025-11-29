@@ -1,0 +1,11 @@
+name,symbol,endpt_col,strat,mode,short_rol,long_rol,rol,thres,num_std,url
+101_breakdowns_price_realized_usd_by_age,BTC,more_10y,zscore,long_short,,,501,2,,https://api.glassnode.com/v1/metrics/breakdowns/price_realized_usd_by_age
+102_derivatives_futures_open_interest_perpetual_sum,BTC,crypto.com,zscore,long_short,,,171,2.4,,https://api.glassnode.com/v1/metrics/derivatives/futures_open_interest_perpetual_sum_all
+103_entities_supply_balance_1k_10k,BTC,v,ma_cross,long,28,200,,,,https://api.glassnode.com/v1/metrics/entities/supply_balance_1k_10k
+104_indicators_ssr,BTC,l,zscore,long,,,381,3,,https://api.glassnode.com/v1/metrics/indicators/ssr
+105_derivatives_futures_volume_daily_sum,BTC,v,momentum,short,,,52,25,,https://api.glassnode.com/v1/metrics/derivatives/futures_volume_daily_sum
+106_market_spot_volume_daily_sum_all,ETH,kucoin,zscore,long_short,,,351,2.8,,https://api.glassnode.com/v1/metrics/market/spot_volume_daily_sum_all
+107_addresses_supply_distribution_relative,ETH,100_1k,momentum,long_short,,,17,1,,https://api.glassnode.com/v1/metrics/addresses/supply_distribution_relative
+108_protocols_aave_v2_borrows_sum_by_token,ETH,REN,zscore,long_short,,,461,-2,,https://api.glassnode.com/v1/metrics/protocols/aave_v2_borrows_sum_by_token
+109_supply_burned,ETH,v,zscore,long_short,,,181,2.6,,https://api.glassnode.com/v1/metrics/supply/burned
+110_addresses_non_zero_count,ETH,v,ma_cross,long_short,28,50,,,,https://api.glassnode.com/v1/metrics/addresses/non_zero_count
